@@ -333,12 +333,12 @@
             "font_weight": null
           },
           "operator": {
-            "color": "#ffffff",
+            "color": "#71717aff",
             "font_style": null,
             "font_weight": null
           },
           "operator.controlFlow": {
-            "color": "#ffffff",
+            "color": "#71717aff",
             "font_style": null,
             "font_weight": 700
           },
@@ -426,6 +426,9 @@
             "color": "#9d70ffff",
             "font_style": null,
             "font_weight": null
+          },
+          "tag.punctuation.bracket": {
+            "color": "#aaaaaaff"
           },
           "text.literal": {
             "color": "#ffffff",

@@ -427,6 +427,9 @@
             "font_style": null,
             "font_weight": null
           },
+          "tag.punctuation.bracket": {
+            "color": "#525252ff"
+          },
           "text.literal": {
             "color": "#000000",
             "font_style": null,
