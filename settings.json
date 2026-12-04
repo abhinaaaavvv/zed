@@ -1,4 +1,6 @@
 {
+  "close_panel_on_toggle": true,
+  "disable_ai": false,
   "restore_on_startup": "launchpad",
   "format_on_save": "on",
   "ui_font_size": 11.5,
@@ -233,7 +235,6 @@
   },
   "agent": {
     "enabled": true,
-    "button": false,
     "flexible": false,
     "default_width": 480.0,
     "use_modifier_to_send": false,
