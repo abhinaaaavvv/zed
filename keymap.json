@@ -1,4 +1,5 @@
 [
+  // Vim: Escape insert mode
   {
     "context": "Editor && vim_mode == insert",
     "bindings": {
@@ -6,32 +7,47 @@
       "j j": "vim::NormalBefore",
     },
   },
+
+  // Disable conflicting default AI shortcuts
   {
-    "context": "ProjectPanel && not_editing",
+    "context": "Editor && edit_prediction",
     "bindings": {
-      "l": "project_panel::CollapseSelectedEntry",
-      "h": "project_panel::ExpandSelectedEntry",
+      "alt-j": null,
+      "alt-k": null,
+      "alt-l": null,
     },
   },
+
+  // Disable default inline assist shortcuts
+  {
+    "context": "vim_mode == insert",
+    "bindings": {
+      "ctrl-x ctrl-a": null,
+    },
+  },
+
+  // LSP: Code actions
   {
     "context": "(vim_mode == insert || (VimControl && !menu))",
-    "bindings": { "alt-a": "editor::ToggleCodeActions" },
+    "bindings": {
+      "alt-a": "editor::ToggleCodeActions",
+    },
   },
+
+  // Vim: Normal and Visual mode
   {
-    "context": "(Editor && edit_prediction)",
-    "bindings": { "tab": "editor::AcceptEditPrediction" },
-  },
-  {
-    "context": "vim_mode == normal || vim_mode == visual",
+    "context": "Editor && (vim_mode == normal || vim_mode == visual) && !menu",
     "bindings": {
       "g w": "vim::HelixJumpToWord",
       "space w": "pane::CloseActiveItem",
       "space r": "projects::OpenRecent",
-    },
-  },
-  {
-    "context": "Workspace",
-    "bindings": {
+      "space g d": "editor::ToggleSelectedDiffHunks",
+      "space p d": "diagnostics::Deploy",
+
+      // Inline assist
+      "ctrl-enter": "assistant::InlineAssist",
+
+      // Move active tab between panes
       "alt-h": [
         "workspace::MoveItemToPaneInDirection",
         { "direction": "left" },
@@ -47,10 +63,40 @@
       ],
     },
   },
+
+  // Insert mode: Editing and AI
+  {
+    "context": "Editor && mode == full && vim_mode == insert",
+    "bindings": {
+      "alt-s": "editor::ShowEditPrediction",
+      "ctrl-enter": "editor::NewlineBelow",
+      "ctrl-shift-enter": "editor::NewlineAbove",
+    },
+  },
+
+  // Insert mode: Partial AI completions
+  {
+    "context": "Editor && vim_mode == insert && edit_prediction",
+    "bindings": {
+      "alt-w": "editor::AcceptNextWordEditPrediction",
+      "alt-l": "editor::AcceptNextLineEditPrediction",
+    },
+  },
+
+  // Accept full AI prediction
+  {
+    "context": "Editor && vim_mode == insert && edit_prediction && edit_prediction_mode == eager && !showing_completions",
+    "bindings": {
+      "tab": "editor::AcceptEditPrediction",
+    },
+  },
+
+  // Terminal
   {
     "context": "Terminal",
     "bindings": {
       "ctrl-w": "pane::CloseActiveItem",
+      "ctrl-i": "assistant::InlineAssist",
     },
   },
 ]

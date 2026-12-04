@@ -1,4 +1,6 @@
 {
+  "restore_on_startup": "launchpad",
+  "format_on_save": "on",
   "ui_font_size": 11.5,
   "accessible_mode": true,
   "scroll_sensitivity": 3.0,
@@ -13,15 +15,17 @@
   "diff_view_style": "split",
   "bottom_dock_layout": "contained",
   "scroll_beyond_last_line": "vertical_scroll_margin",
-  "restore_on_startup": "launchpad",
-  "autosave": "on_focus_change",
-  "format_on_save": "on",
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 100,
+    },
+  },
   "focus_follows_mouse": {
     "enabled": false,
   },
   "code_lens": "off",
   "cursor_animation": {
-    "enabled": true
+    "enabled": true,
   },
   "auto_signature_help": false,
   "window_title_format": "${projectName}${separator}${fileName}",
@@ -29,7 +33,6 @@
     "font_size": 12.0,
   },
   "auto_update": true,
-  "disable_ai": true,
   "redact_private_values": false,
   "use_system_window_tabs": false,
   "close_on_file_delete": true,
@@ -43,7 +46,6 @@
     "active_language_button": true,
     "cursor_position_button": true,
   },
-  "icon_theme": "Symbols Icon Theme",
   "theme": "Truly Zen Dark",
   "which_key": {
     "delay_ms": null,
@@ -101,6 +103,7 @@
     "modal_max_width": "small",
   },
   "show_edit_predictions": true,
+  "show_completions_on_input": true,
   "text_rendering_mode": "platform_default",
   "selection_highlight": true,
   "vim": {
@@ -177,6 +180,7 @@
   "zoomed_padding": true,
   "active_pane_modifiers": {},
   "terminal": {
+    "flexible": true,
     "font_family": "Lilex Nerd Font",
     "default_height": 300.0,
     "cursor_shape": "bar",
@@ -213,24 +217,32 @@
   },
   "on_last_window_closed": "platform_default",
   "edit_predictions": {
+    "zed": {},
+    "ollama": {
+      "prompt_format": "zeta2",
+    },
+    "mode": "eager",
     "open_ai_compatible_api": {
-      "prompt_format": "zeta",
+      "prompt_format": "zeta2",
+      "model": "",
     },
     "copilot": {
       "enable_next_edit_suggestions": true,
     },
-    "mode": "subtle",
-    "provider": "zed",
+    "provider": "copilot",
   },
   "agent": {
+    "enabled": true,
+    "button": false,
+    "flexible": false,
+    "default_width": 480.0,
+    "use_modifier_to_send": false,
     "threads_sidebar": {
       "position": "right",
+      "auto_open": false,
     },
-    "default_width": 480.0,
-    "button": true,
     "dock": "right",
     "terminal_init_command": "",
-    "flexible": false,
     "favorite_models": [
       {
         "provider": "google",
@@ -262,11 +274,12 @@
       "provider": "openrouter",
       "model": "stealth/ox-alpha",
     },
-    "default_profile": "ask",
+    "default_profile": "write",
     "default_model": {
+      "effort": "medium",
       "enable_thinking": true,
-      "provider": "openrouter",
-      "model": "stealth/ox-alpha",
+      "provider": "openai-subscribed",
+      "model": "gpt-6.2-sol",
     },
     "model_parameters": [],
   },
@@ -313,7 +326,6 @@
   "tab_bar": {
     "show_nav_history_buttons": false,
     "show": true,
-    "show_tab_bar_buttons": true,
   },
   "title_bar": {
     "show_branch_status_icon": false,
@@ -322,10 +334,5 @@
     "show_menus": false,
     "show_sign_in": true,
     "show_project_items": true,
-  },
-  "sticky_scroll": {},
-  "minimap": {
-    "show": "auto",
-    "display_in": "all_editors",
   },
 }
