@@ -1,0 +1,19 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Custom Icons",
+  "author": "Abhinav Sarkar",
+  "themes": [
+    {
+      "name": "Custom Icons",
+      "appearance": "dark",
+      "file_suffixes": {
+        "rs": "rust"
+      },
+      "file_icons": {
+        "rust": {
+          "path": "./icons/rust.svg"
+        }
+      }
+    }
+  ]
+}

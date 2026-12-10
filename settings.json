@@ -1,10 +1,14 @@
 {
+  "icon_theme": "Custom Icons",
+  "accessible_mode": true,
+  "minimap": {
+    
+  },
+  "disable_ai": true,
   "close_panel_on_toggle": true,
-  "disable_ai": false,
   "restore_on_startup": "launchpad",
   "format_on_save": "on",
   "ui_font_size": 11.5,
-  "accessible_mode": true,
   "scroll_sensitivity": 3.0,
   "cursor_blink": false,
   "vertical_scroll_margin": 5.0,
@@ -23,11 +27,10 @@
     },
   },
   "focus_follows_mouse": {
-    "enabled": false,
-  },
+    },
   "code_lens": "off",
   "cursor_animation": {
-    "enabled": true,
+    "enabled": true
   },
   "auto_signature_help": false,
   "window_title_format": "${projectName}${separator}${fileName}",
@@ -61,7 +64,7 @@
     "min_line_number_digits": 4,
   },
   "debugger": {
-    "dock": "left",
+    "dock": "bottom",
   },
   "instrumentation": {
     "performance_profiler": {
@@ -182,6 +185,9 @@
   "zoomed_padding": true,
   "active_pane_modifiers": {},
   "terminal": {
+    "scrollbar": {
+      "show": "never"
+    },
     "flexible": true,
     "font_family": "Lilex Nerd Font",
     "default_height": 300.0,
@@ -275,7 +281,7 @@
       "provider": "openrouter",
       "model": "stealth/ox-alpha",
     },
-    "default_profile": "write",
+    "default_profile": "ask",
     "default_model": {
       "effort": "medium",
       "enable_thinking": true,
@@ -286,7 +292,8 @@
   },
   "helix_mode": false,
   "git_panel": {
-    "file_icons": false,
+    "collapse_untracked_diff": false,
+    "file_icons": true,
     "tree_view": true,
     "show_count_badge": false,
     "default_width": 300.0,
@@ -294,7 +301,6 @@
     "dock": "left",
   },
   "project_panel": {
-    "indent_size": 15.0,
     "bold_folder_labels": false,
     "git_status_indicator": false,
     "dock": "left",
@@ -307,7 +313,7 @@
     },
     "diagnostic_badges": true,
     "indent_guides": {
-      "show": "never",
+      "show": "never"
     },
     "file_icons": true,
     "button": true,
