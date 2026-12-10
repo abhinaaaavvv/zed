@@ -98,7 +98,7 @@
         "terminal.ansi.white": "#ffffffff",
         "terminal.ansi.bright_white": "#ffffffff",
         "terminal.ansi.dim_white": "#555555ff",
-        "link_text.hover": "#aaaaaaff",
+        "link_text.hover": "#e5e5e5ff",
         "version_control.added": "#14b8a6ff",
         "version_control.modified": "#aaaaaaff",
         "version_control.deleted": "#9d70ffff",
