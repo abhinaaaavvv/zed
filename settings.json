@@ -1,6 +1,12 @@
 {
+  "accessible_mode": false,
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 500
+    }
+  },
+  "buffer_font_size": 12.0,
   "icon_theme": "Zed (Default)",
-  "accessible_mode": true,
   "minimap": {
     
   },
@@ -10,27 +16,20 @@
   "format_on_save": "on",
   "ui_font_size": 11.5,
   "scroll_sensitivity": 3.0,
-  "cursor_blink": false,
   "vertical_scroll_margin": 5.0,
   "vim_mode": true,
   "buffer_line_height": {
     "custom": 2.0,
   },
-  "buffer_font_size": 12.0,
   "tasks": {},
   "diff_view_style": "split",
   "bottom_dock_layout": "contained",
   "scroll_beyond_last_line": "vertical_scroll_margin",
-  "autosave": {
-    "after_delay": {
-      "milliseconds": 100,
-    },
-  },
   "focus_follows_mouse": {
     },
   "code_lens": "off",
   "cursor_animation": {
-    "enabled": true
+    
   },
   "auto_signature_help": false,
   "window_title_format": "${projectName}${separator}${fileName}",
@@ -326,9 +325,9 @@
   },
   "preview_tabs": {},
   "tabs": {
+    "show_diagnostics": "all",
     "file_icons": false,
     "git_status": false,
-    "show_diagnostics": "all",
   },
   "tab_bar": {
     "show_nav_history_buttons": false,
